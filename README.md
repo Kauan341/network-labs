@@ -9,6 +9,7 @@ The goal is to document practical exercises, troubleshooting scenarios and netwo
 | Lab | Topic | Status |
 |-----|-------|--------|
 | 01 | LAN Fundamentals and Basic Troubleshooting | ✅ Completed |
+| 02 | IPv4 Comunication Types | ✅ Completed |
 
 ---
 
